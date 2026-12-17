@@ -1,5 +1,5 @@
 # osu-Diary
-**osu!Diary** (not diarea) - a tool that let you summarize all of your scores and plays to investigate everyday personal statistics.
+**osu!Diary** (not diarea) - a tool for **osu!stable** that let you summarize all of your scores and plays to investigate everyday personal statistics.
 
 In osu!, your stats are scattered: the website only keeps your top plays, and `scores.db` does not record retries, fails, hit stability (UR), or how a particular day actually went. **osu!Diary** brings everything into one place: it imports your local history from `scores.db`, `osu!.db`, and `.osr` replays, and quietly tracks live attempts while you play (even when minimized to the system tray). Your osu! files are never modified.
 
@@ -33,6 +33,8 @@ For any attempt or beatmap, you can open detailed stats:
 
 ### Profile & Servers
 The header displays your player card (avatar, banner, country flag, clan/team, rank, PP, accuracy, and top 50 plays). You can connect official **Bancho** in **Settings → Profile & Servers**.
+
+(Profile system on private servers currently in dev, but you can add it)
 
 
 ## Where Data Is Stored
