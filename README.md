@@ -32,7 +32,7 @@ For any attempt or beatmap, you can open detailed stats:
 - **Summary** — active days, streaks, unique maps, and monthly activity.
 
 ### Profile & Servers
-The header displays your player card (avatar, banner, country flag, clan/team, rank, PP, accuracy, and top 50 plays). You can connect official **Bancho** or any Akatsuki/Ripple-compatible private server in **Settings → Profile & Servers**.
+The header displays your player card (avatar, banner, country flag, clan/team, rank, PP, accuracy, and top 50 plays). You can connect official **Bancho** in **Settings → Profile & Servers**.
 
 
 ## Where Data Is Stored
