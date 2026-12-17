@@ -3,8 +3,6 @@
 
 In osu!, your stats are scattered: the website only keeps your top plays, and `scores.db` does not record retries, fails, hit stability (UR), or how a particular day actually went. **osu!Diary** brings everything into one place: it imports your local history from `scores.db`, `osu!.db`, and `.osr` replays, and quietly tracks live attempts while you play (even when minimized to the system tray). Your osu! files are never modified.
 
----
-
 ## Quick Start
 
 If you are using the prebuilt release:
