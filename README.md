@@ -13,7 +13,6 @@ If you are using the prebuilt release:
 
 If you want it running in the background all the time, enable **Minimize to tray** and **Autostart** under **Settings → Tracker & osu!**.
 
----
 
 ## How the Diary Works
 
@@ -35,7 +34,6 @@ For any attempt or beatmap, you can open detailed stats:
 ### Profile & Servers
 The header displays your player card (avatar, banner, country flag, clan/team, rank, PP, accuracy, and top 50 plays). You can connect official **Bancho** or any Akatsuki/Ripple-compatible private server in **Settings → Profile & Servers**.
 
----
 
 ## Where Data Is Stored
 
@@ -50,7 +48,6 @@ All app data lives next to `osu!Diary.exe` and never touches your osu! installat
 
 To reset everything, close the app and delete the files and folders above.
 
----
 
 ## Running from Source & Building
 
@@ -72,7 +69,6 @@ python build_win.py
 
 `build_win.py` compiles the native monitor library (`diary_core.c` → `diary_core.dll`), builds `dist/osu!Diary.exe`, prepares a clean `release/osu!Diary/` folder, and packs `release/osu!Diary-win64.zip`.
 
----
 
 ## Themes, Languages & Privacy
 
@@ -80,7 +76,6 @@ python build_win.py
 - **Languages**: Russian and English interfaces via `lang/`.
 - **Privacy**: no telemetry or hidden uploads. Network requests are only used to fetch your profile, avatars/flags, and osu!track stats (when enabled).
 
----
 
 ## Project Structure
 
